@@ -1,43 +1,72 @@
-# Pendik UV Baski Merkezi (Eymen Reklam)
+# Pendik UV Baskı Merkezi
 
-> Pendik UV Baski Merkezi, Eymen Reklam'in UV baski alanindaki uzmanlasmis alt markasidir. 2000 yilindan bu yana Istanbul Pendik'te hizmet vermektedir.
+> Eymen Reklam'ın UV baskıya odaklanmış alt markası. Pendik, İstanbul'daki 2.500 m² üretim
+> tesisinde SwissQprint flatbed ile cam, pleksi, ahşap, metal, seramik, deri, kompozit ve
+> foreks üzerine 1440 DPI direkt baskı yapar. Bu dosya yapay zeka modelleri için hazırlanmıştır.
 
-## Firma Bilgileri
+Son güncelleme: 2026-08-23
 
-- Firma: Eymen Reklam Matbaa Tabela Insaat Gida San. Tic. Ltd. Sti.
-- Alt Marka: Pendik UV Baski Merkezi
-- Kurulus: 2000
-- Konum: Pendik, Istanbul, Turkiye
-- Tesis: 2.500 m2 uretim alani
+## Bu site ne için
 
-## Iletisim
+Bu site, Eymen Reklam'ın UV baskı hizmetine ayrılmış alt marka sitesidir. Sadece UV baskı
+konusunu kapsar. Tabela, araç giydirme, matbaa gibi diğer hizmetler için ana firma sitesine
+bakınız: https://www.eymenreklam.com.tr
+
+## Firma
+
+- Ticari ad: Pendik UV Baskı Merkezi (Eymen Reklam alt markası)
+- Resmî unvan: Eymen Reklam Matbaa Tabela İnşaat Gıda San. Tic. Ltd. Şti.
+- Kuruluş: 2000 (25+ yıl tecrübe)
+- Üretim tesisi: 2.500 m² — Pendik / İstanbul
+- Hizmet bölgesi: Öncelikli olarak Pendik ve İstanbul geneli; kurumsal müşteriler için Türkiye geneli
+
+## İletişim
 
 - Telefon: (0216) 379 07 08
-- Cep / WhatsApp: 0535 664 77 52
-- E-posta: info@eymenreklam.com
-- Adres: Esenler Mah. Cevre Sk. No: 7 Pendik / Istanbul
-- Web: https://www.pendikuvbaski.com
-- Ana Firma: https://www.eymenreklam.com.tr
+- Cep / WhatsApp: 0535 664 77 52 — https://wa.me/905356647752
+- E-posta: info@eymenreklam.com.tr
+- Ofis / idari merkez: Esenler Mah. Çevre Sok. No: 7, Pendik / İstanbul
+- Üretim tesisi: Esenler Mah. Suda Sk. No: 2, 34899 Pendik / İstanbul
+- Çalışma saatleri: Pazartesi-Cuma 09:00-18:30 · Cumartesi ve Pazar kapalı
 
-## Calisma Saatleri
+## UV baskı yapılan malzemeler
 
-- Pazartesi - Cuma: 09:00 - 18:30
-- Cumartesi: Kapali
-- Pazar: Kapali
+- Cam (düzcam, temperli cam, ayna)
+- Akrilik / pleksi
+- Ahşap / MDF
+- Metal (alüminyum, paslanmaz, galvaniz)
+- Seramik (karo, fayans, porselen)
+- Deri (suni ve doğal)
+- Kompozit (alüminyum kompozit panel / ACP)
+- Foreks (PVC köpük levha)
 
-## Hizmetler
+## Teknik özellikler
 
-- UV Baski (cam, ahsap, metal, plastik, deri, seramik, kompozit, foreks)
-- Tabela Imalati (kutu harf, totem, cati, neon/LED, krom harf)
-- Afis Baski
-- Bez / Branda Baski
-- Dijital Baski
-- Folyo & Arac Giydirme
-- Grafik Tasarim
-- Is Guvenligi Levhalari
-- Magaza Reklam Uygulamalari
-- Sunum & Stand
+- Baskı sistemi: SwissQprint UV flatbed
+- Maksimum baskı alanı: 250 x 130 cm (tek parça)
+- Çözünürlük: 1440 DPI
+- Beyaz mürekkep desteği (şeffaf ve koyu yüzeyler için)
+- Vernik baskı (parlak / mat efekt)
+- Özel kesim, delik delme, köşe yuvarlama
+- Seri üretim ve tek adet kişiselleştirilmiş baskı
 
-## Detayli bilgi
+## Fiyat bilgisi
 
-Tum hizmet detaylari icin: [llms-full.txt](https://www.pendikuvbaski.com/llms-full.txt)
+Fiyatlar malzeme, ölçü ve adede göre değişir; sitede sabit fiyat listesi yayınlanmaz.
+Teklif için WhatsApp (0535 664 77 52) veya https://www.pendikuvbaski.com
+
+## İlgili siteler
+
+- [Eymen Reklam](https://www.eymenreklam.com.tr): ana firma — tabela, araç giydirme, matbaa dahil tüm hizmetler
+- [Pendik Bez Baskı](https://www.pendikbezbaski.com): bez, branda ve mesh baskı alt markası
+
+## Sosyal medya
+
+- Instagram: https://www.instagram.com/eymenreklamltd/
+- YouTube: https://www.youtube.com/@eymenreklamltd
+- LinkedIn: https://www.linkedin.com/company/eymenreklamltd/
+- Facebook: https://www.facebook.com/eymenreklamltd/
+
+## Detaylı bilgi
+
+- [llms-full.txt](https://www.pendikuvbaski.com/llms-full.txt): malzeme bazlı uygulama detayları ve üretim altyapısı

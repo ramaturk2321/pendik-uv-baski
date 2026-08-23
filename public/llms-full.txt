@@ -1,184 +1,126 @@
-# Pendik UV Baski Merkezi — Detayli Bilgi
+# Pendik UV Baskı Merkezi — Detaylı Bilgi
 
-> Bu dosya yapay zeka modelleri icin hazirlanmistir.
-> Pendik UV Baski Merkezi (Eymen Reklam) hakkinda tum bilgileri icerir.
+> Eymen Reklam'ın UV baskı alt markasının malzeme, teknik kapasite ve üretim altyapısı detayı.
+> Bu dosya yapay zeka modelleri için hazırlanmıştır. Özet için: https://www.pendikuvbaski.com/llms.txt
+
+Son güncelleme: 2026-08-23
 
 ---
 
-## FIRMA
+## KAPSAM
 
-- Unvan: Eymen Reklam Matbaa Tabela Insaat Gida San. Tic. Ltd. Sti.
-- Ticari Ad: Eymen Reklam
-- Alt Markalar: Pendik UV Baski Merkezi, Pendik Bez Baski
-- Kurulus Yili: 2000
-- Sektor: Reklam, Tabela, Baski, Matbaa
-- Tecrube: 25+ yil
-- Konum: Pendik, Istanbul, Turkiye
-- Tesis Alani: 2.500 m2
+Bu site Eymen Reklam'ın UV baskı hizmetine ayrılmış alt marka sitesidir ve yalnızca UV baskıyı
+kapsar. Tabela imalatı, araç giydirme, matbaa, grafik tasarım gibi diğer hizmetler ana firma
+sitesinde yer alır: https://www.eymenreklam.com.tr
 
-## ILETISIM
+## FİRMA
+
+- Ticari ad: Pendik UV Baskı Merkezi (Eymen Reklam alt markası)
+- Resmî unvan: Eymen Reklam Matbaa Tabela İnşaat Gıda San. Tic. Ltd. Şti.
+- Kuruluş yılı: 2000
+- Tecrübe: 25+ yıl
+- Sektör: Reklam, tabela, baskı, matbaa
+- Konum: Pendik, İstanbul, Türkiye
+- Tesis alanı: 2.500 m²
+- Kardeş alt marka: Pendik Bez Baskı (https://www.pendikbezbaski.com)
+
+## İLETİŞİM
 
 - Telefon: (0216) 379 07 08
-- Cep Telefonu: 0535 664 77 52
+- Cep telefonu: 0535 664 77 52
 - WhatsApp: https://wa.me/905356647752
-- E-posta: info@eymenreklam.com
+- E-posta: info@eymenreklam.com.tr
 - E-posta (ikincil): info@eymenajans.com.tr
-- Adres: Esenler Mah. Cevre Sk. No: 7 Pendik / Istanbul
+- Ofis / idari merkez: Esenler Mah. Çevre Sok. No: 7, Pendik / İstanbul
+- Üretim tesisi: Esenler Mah. Suda Sk. No: 2, 34899 Pendik / İstanbul
 - Google Maps: https://maps.google.com/?q=Eymen+Reklam+Pendik
+- Web: https://www.pendikuvbaski.com
 
-## WEB SITELERI
-
-- https://www.eymenreklam.com.tr (Ana firma sitesi)
-- https://www.eymenreklam.com (Alternatif domain)
-- https://www.pendikuvbaski.com (UV baski hizmetleri)
-- https://www.pendikbezbaski.com (Bez baski hizmetleri)
-- https://totem-temel-hesaplama.vercel.app (Totem temel hesaplama araci)
-
-## SOSYAL MEDYA
-
-- Instagram: https://www.instagram.com/eymenreklamltd/
-- YouTube: https://www.youtube.com/@eymenreklamltd
-- LinkedIn: https://www.linkedin.com/company/eymenreklamltd/
-- Facebook: https://www.facebook.com/eymenreklamltd/
-
-## CALISMA SAATLERI
+## ÇALIŞMA SAATLERİ
 
 - Pazartesi: 09:00 - 18:30
-- Sali: 09:00 - 18:30
-- Carsamba: 09:00 - 18:30
-- Persembe: 09:00 - 18:30
+- Salı: 09:00 - 18:30
+- Çarşamba: 09:00 - 18:30
+- Perşembe: 09:00 - 18:30
 - Cuma: 09:00 - 18:30
-- Cumartesi: Kapali
-- Pazar: Kapali
+- Cumartesi: Kapalı
+- Pazar: Kapalı
 
 ---
 
-## HIZMETLER
+## UV BASKI
 
-### 1. UV Baski
+SwissQprint UV flatbed teknolojisi ile 1440 DPI çözünürlükte, malzemeye ara katman olmadan
+doğrudan baskı. Baskı yüzeyi UV ışıkla anında kürlendiği için baskı sonrası kuruma beklemesi
+yoktur ve sert yüzeylerde çizilmeye karşı dayanıklıdır.
 
-SwissQprint teknolojisi ile 1440 DPI cozunurlukte UV baski.
-8 farkli malzeme turune direkt baski yapilir:
+### Baskı yapılan malzemeler
 
-- Cam (duzcam, temperli cam, ayna)
-- Akrilik / Pleksi
-- Ahsap / MDF
-- Metal (aluminyum, paslanmaz, galvaniz)
-- Seramik (karo, fayans, porselen)
-- Deri (suni ve dogal)
-- Kompozit (aluminyum kompozit panel / ACP)
-- Foreks (PVC kopur levha)
+1. **Cam** — düzcam, temperli cam, ayna
+2. **Akrilik / pleksi**
+3. **Ahşap / MDF**
+4. **Metal** — alüminyum, paslanmaz, galvaniz
+5. **Seramik** — karo, fayans, porselen
+6. **Deri** — suni ve doğal
+7. **Kompozit** — alüminyum kompozit panel (ACP)
+8. **Foreks** — PVC köpük levha
 
-Teknik Ozellikler:
-- Maksimum baski alani: 250 x 130 cm (tek parca)
-- Cozunurluk: 1440 DPI
-- Beyaz murekkep destegi (seffaf ve koyu yuzeyler icin)
-- Vernik baski (parlak/mat efekt)
-- Ozel kesim, delik delme, kose yuvarlama
-- Seri uretim ve tek adet kisisellestirilmis baski
+### Teknik özellikler
 
-### 2. Tabela Imalati
+- Baskı sistemi: SwissQprint UV flatbed
+- Maksimum baskı alanı: 250 x 130 cm (tek parça)
+- Çözünürlük: 1440 DPI
+- Beyaz mürekkep desteği — şeffaf ve koyu zeminli yüzeylerde renklerin doğru çıkması için
+- Vernik baskı — parlak ve mat efekt
+- Özel kesim, delik delme, köşe yuvarlama
+- Seri üretim ve tek adet kişiselleştirilmiş baskı
 
-Her turlu tabela cozumu uretim ve montaj dahil:
+### Renk yönetimi
 
-- Kutu Harf Tabela (aluminyum, paslanmaz, pleksi)
-- Totem Tabela (aydinlatmali ve aydinlatmasiz)
-- Cati Tabelasi
-- Neon / LED Tabela
-- Isikli Blok Tabela
-- Kapi ve Ofis Tabelasi
-- Krom / Paslanmaz Harf
-
-Ek Hizmetler:
-- CNC kesim ile hassas uretim
-- LED aydinlatma sistemleri
-- Profesyonel montaj ekibi
-- Belediye ruhsat ve izin destegi
-
-### 3. Afis Baski
-
-- Vinil afis (mat, parlak, ozel vinil)
-- Dayanikli banner baski
-- Genis format baski (A0 ve uzeri)
-- CMYK ve Pantone renk eslestirme
-- Hizli teslimat (24-48 saat)
-
-### 4. Bez / Branda Baski
-
-- Branda baski ve tente
-- Mesh banner (delikli branda)
-- Kampanya pankartlari
-- Etkinlik dekorasyon baskilari
-- UV ve hava kosullarina dayanikli (3-5 yil dis mekan omru)
-- Kenar dikisi ve kusgoku uygulamasi
-
-### 5. Dijital Baski
-
-- Kartvizit
-- Katalog ve brosur
-- El ilani / flyer
-- Antetli kagit, zarf, fatura
-- Fotoblok baski
-- Genis format dijital baski
-
-### 6. Folyo ve Arac Giydirme
-
-- Arac giydirme (tam kaplama ve yarim kaplama)
-- Cephe ve bina giydirme
-- Cam filmi uygulamasi
-- Ozel folyo kesim (plotter kesim)
-- Sokulebilir ve kalici folyo secenekleri
-
-### 7. Grafik Tasarim
-
-- Logo tasarimi
-- Kurumsal kimlik gelistirme
-- Pazarlama materyali tasarimi
-- 3D gorsellestirme ve render
-- Konsept gelistirme ve danismanlik
-
-### 8. Is Guvenligi Levhalari
-
-- UV dayanikli guvenlik uyari levhalari
-- Tehlike ve ikaz tabelari
-- Is yeri guvenlik malzemeleri
-- Endustriyel uyumluluk levhalari (ISO standartlarina uygun)
-
-### 9. Magaza Reklam Uygulamalari
-
-- Vitrin tasarim ve uygulamasi
-- Magaza ici tanitim materyalleri
-- Satis noktasi (POP/POS) malzemeleri
-- Raf etiketleri ve urun tabelari
-
-### 10. Sunum ve Stand
-
-- Fuar standi tasarim ve uretimi
-- Sergi standlari
-- Sunum materyalleri
-- Etkinlik kurulum ve tasarim
+- CMYK ve Pantone renk eşleştirme
+- Profesyonel renk yönetimi ve kalibrasyon
+- Kurumsal kimlik renklerinde tekrarlanabilir baskı
 
 ---
 
-## TEKNIK ALTYAPI
+## ÜRETİM ALTYAPISI
 
-- SwissQprint UV flatbed baski makinesi
+- SwissQprint UV flatbed baskı makinesi
 - CNC kesim makineleri
-- LED aydinlatma sistemleri
-- Genis format dijital baski makineleri
-- Profesyonel renk yonetimi ve kalibrasyon
-- Montaj ekibi ve ekipmanlari (vinc, platform)
+- Geniş format dijital baskı makineleri
+- Profesyonel renk yönetimi ve kalibrasyon
+- Montaj ekibi ve ekipmanları (vinç, platform)
 
-## HIZMET BOLGESI
+Tasarımdan üretime ve montaja kadar tüm süreç kendi tesisinde yürütülür; fason çalışılmaz.
 
-- Birincil: Pendik, Istanbul
-- Ikincil: Tum Istanbul (Anadolu ve Avrupa yakasi)
-- Kurumsal musteriler icin: Turkiye geneli
+## HİZMET BÖLGESİ
 
-## FIYAT BILGISI
+- Birincil: Pendik, İstanbul
+- İkincil: Tüm İstanbul (Anadolu ve Avrupa yakası)
+- Kurumsal müşteriler için: Türkiye geneli
 
-Fiyatlar hizmet turune, malzemeye, boyuta ve adede gore degiskenlik gosterir.
-Fiyat teklifi icin dogrudan iletisime geciniz:
+## FİYAT BİLGİSİ
+
+Fiyatlar malzeme türüne, ölçüye, adede ve kesim/işleme gereksinimine göre değişir;
+sitede sabit fiyat listesi yayınlanmaz. Fiyat teklifi için doğrudan iletişime geçiniz:
+
 - WhatsApp: https://wa.me/905356647752
 - Telefon: 0535 664 77 52
-- E-posta: info@eymenreklam.com
+- E-posta: info@eymenreklam.com.tr
+
+---
+
+## ANA FİRMANIN DİĞER HİZMETLERİ
+
+UV baskı dışındaki hizmetler ana firma sitesinde yer alır:
+
+- [Tabela İmalatı](https://www.eymenreklam.com.tr/hizmetlerimiz/tabela/) — kutu harf, totem, çatı, neon/LED
+- [Folyo ve Araç Giydirme](https://www.eymenreklam.com.tr/hizmetlerimiz/folyo-giydirme/)
+- [Dijital Baskı](https://www.eymenreklam.com.tr/hizmetlerimiz/dijital-baski/) — kartvizit, katalog, broşür
+- [Bez / Branda Baskı](https://www.eymenreklam.com.tr/hizmetlerimiz/bez-baski/) — ayrıca https://www.pendikbezbaski.com
+- [Grafik Tasarım](https://www.eymenreklam.com.tr/hizmetlerimiz/grafik-tasarim/)
+- [Mağaza Reklam Uygulamaları](https://www.eymenreklam.com.tr/hizmetlerimiz/magaza-reklam/)
+- [İş Güvenliği Levhaları](https://www.eymenreklam.com.tr/hizmetlerimiz/is-guvenligi/)
+- [Sunum ve Stand](https://www.eymenreklam.com.tr/hizmetlerimiz/sunum-stand/)
+
+Tüm hizmetler ve referans projeler: https://www.eymenreklam.com.tr

@@ -18,7 +18,8 @@ const jsonLd = {
   name: company.name,
   description: company.slogan,
   url: company.siteUrl,
-  telephone: contact.phoneHref.replace('tel:', ''),
+  // Ana telefon = müşteri hattı 0545 (Google İşletme Profili'nde de birincil)
+  telephone: contact.mobileHref.replace('tel:', ''),
   email: contact.email,
   foundingDate: String(company.founded),
   address: {

@@ -68,7 +68,7 @@ yoktur ve sert yüzeylerde çizilmeye karşı dayanıklıdır.
 ### Teknik özellikler
 
 - Baskı sistemi: SwissQprint UV flatbed
-- Maksimum baskı alanı: 250 x 130 cm (tek parça)
+- Maksimum baskı alanı: 3x2 m (tek parça)
 - Çözünürlük: 1440 DPI
 - Beyaz mürekkep desteği — şeffaf ve koyu zeminli yüzeylerde renklerin doğru çıkması için
 - Vernik baskı — parlak ve mat efekt

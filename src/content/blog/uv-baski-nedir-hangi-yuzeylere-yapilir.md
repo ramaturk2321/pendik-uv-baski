@@ -1,6 +1,6 @@
 ---
 title: "UV Baskı Nedir? Cam, Pleksi, Ahşap ve Metale Nasıl Yapılır? (2026 Rehberi)"
-description: "UV baskının çalışma mantığı, hangi yüzeylere uygulandığı, beyaz altbaskı ve vernik ne işe yarar, fiyatı ne belirler. Pendik'teki 4x2 m flatbed tesisimizden pratik rehber."
+description: "UV baskının çalışma mantığı, hangi yüzeylere uygulandığı, beyaz altbaskı ve vernik ne işe yarar, fiyatı ne belirler. Pendik'teki 3x2 m flatbed tesisimizden pratik rehber."
 excerpt: "UV baskı mürekkebi ultraviyole ışıkla saniyeler içinde sertleştirir; bu yüzden cam, pleksi, ahşap ve metale ara katman olmadan doğrudan basılır. Hangi işte hangi malzeme, beyaz altbaskı ne zaman gerekir, fiyatı ne belirler?"
 image: "/images/blog/uv-flatbed-pendik.webp"
 category: "Rehber"
@@ -13,7 +13,7 @@ Bu yazıda Pendik'teki tesisimizde her gün yaptığımız işlerden yola çıka
 
 ## UV baskı hangi yüzeylere yapılır?
 
-Flatbed (düz yatak) makinede kural basittir: yüzey düz olsun, kalınlığı 10 cm'yi geçmesin. Bizim 4x2 metrelik SwissQprint flatbed makinemizde en çok bastığımız malzemeler:
+Flatbed (düz yatak) makinede kural basittir: yüzey düz olsun, kalınlığı 10 cm'yi geçmesin. Bizim 3x2 metrelik SwissQprint flatbed makinemizde en çok bastığımız malzemeler:
 
 - **Cam ve ayna:** vitrin panoları, bölme camları, mutfak tezgâh arkası. Şeffaf olduğu için neredeyse her zaman beyaz altbaskı gerekir.
 - **Pleksi (akrilik):** ofis ve kapı tabelaları, ışıklı pano yüzeyleri, ürün teşhir standları. Arkadan baskı (ayna görüntüsü) ile çizilmeye karşı korunaklı sonuç alınır.
